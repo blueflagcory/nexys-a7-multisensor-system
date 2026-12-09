@@ -1,0 +1,19 @@
+*.cache/
+*.runs/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.sim/
+.Xil/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+webtalk*
+# IP output products (regenerate from .xci)
+ip/**/*
+!ip/**/
+!ip/**/*.xci
+!ip/**/*.prj
+.DS_Store
